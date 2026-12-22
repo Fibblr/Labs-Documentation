@@ -1,22 +1,3 @@
-**Interview Questions**
-
-- For my capstone project, I worked on developing an AI-enhanced SOC and Help-desk system designed to help prioritize security alerts and IT support tickets.
-
-- The system integrated Wazuh, which generated security alerts, and osTicket, which handled incoming help-desk tickets. These systems sent information to our Flask application through HTTP web-hook requests.
-
-- The Flask application received the incoming JSON data and processed it using the Cohere API and the priority-scoring logic. The system evaluated the information and assigned priority scores to help determine which alerts and tickets required the most immediate attention.
-
-- Flask also managed the application's SQLite database, which stored user login information as well as the categorized and prioritized alerts and help-desk tickets. The application then organized these tickets into a queue so developers could focus on the most urgent issues first.
-
-- My primary contributions included developing the priority-scoring algorithm and handling the AI input and output so the Flask application could properly parse and organize the information returned by Cohere. I also helped on some of the SQLite parsing.
-
-- The overall goal was to improve how security alerts and help-desk tickets were evaluated and organized, helping ensure that the most demanding issues received attention first.
-
-- "An API is an interface that allows different software applications to communicate with each other. For example, my project used APIs to connect Wazuh, osTicket, and Cohere AI to our Flask application.
-
-- HTTP requests are how these systems communicate over the web. They use methods such as GET to retrieve information and POST to send information. The receiving server processes the request and returns a response, often containing JSON data.
-
-- Hello, I'm Cameron, but you can call me Cam. I have a bachelor's degree in Cybersecurity and hold a CompTIA certification. I've always had a passion for technology and enjoy continuously learning and exploring new tools. I bring over five years of customer service experience at Meijer, along with hands-on technical experience developing a couple of AI projects, the main one being an AI-enhanced SOC and Helpdesk system using Python, Flask, and Cohere. What sets me apart as an entry-level developer is my cybersecurity background. I naturally think about how applications can fail, what vulnerabilities they might have, and how to make them more secure and reliable. I prioritize error handling, logging, and testing early in development. I'm excited to bring that combination of programming, cybersecurity, and problem-solving skills into an AI Engineering role and continue growing as a developer while building secure, reliable applications.
 
 employee =
 
