@@ -47,13 +47,21 @@ coordinates = (41.589, -88.057)
 
 **Dictionaries**
 
+**KEY: VALUE: PAIR,**
+
 employees = {
 
-101: "John",
+101: {"Name": "John", "DEP": "HR"}
 
-102: "Sarah",
+102: {"Name": "Sarah", "DEP": "Nurse"}
 
-103: "Mike"
+103: {"Name": "Mike", "DEP": "Sales"}
+
+print(employees[101][Name])
+
+print(employees[103][DEP])
+
+Output: "John" "Sales"
 
 }
 
