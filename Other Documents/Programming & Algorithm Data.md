@@ -1,4 +1,5 @@
-**Data Structures/Algorithms/AI Cheat Sheet**
+**Data Structures/Algorithms/AI Cheat Sheet:**
+
 
 **Python data structures**
 
