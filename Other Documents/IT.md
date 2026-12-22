@@ -1,4 +1,4 @@
-**IT Cheat Sheet**
+**IT Cheat Sheet:**
 
 **1. How do you use traceroute to identify where a connection drops?**
 
