@@ -4,7 +4,7 @@
 
 - Traceroute shows the network hops a packet takes to reach its destination. It helps identify the last responding router before a potential connection issue.
 
-- means a hop did not respond; it does not necessarily mean the network is down!!!!!!!
+- Means a hop did not respond; it does not necessarily mean the network is down!!!!!!!
 
 - The first hop is usually the default gateway.
 
